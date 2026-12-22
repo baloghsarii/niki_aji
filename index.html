@@ -23,17 +23,10 @@
 </head>
 <body>
 
-  <!-- Ha előre lelassítottad, az id="myVideo" és a lenti script rész sem feltétlen kell -->
-  <video id="myVideo" autoplay muted loop playsinline>
+  <video autoplay muted loop playsinline>
     <source src="video.mp4" type="video/mp4">
     A böngésződ nem támogatja a videó lejátszását.
   </video>
-
-  <script>
-    const video = document.getElementById('myVideo');
-    // 0.5 = félsebesség (10 mp -> 20 mp). Nyugodtan állítsd pl. 0.7-re is.
-    video.playbackRate = 0.5;
-  </script>
 
 </body>
 </html>
